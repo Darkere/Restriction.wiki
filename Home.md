@@ -6,21 +6,35 @@ Example datapack here:
 
 
 Possible types: "seesky", "level", "dimension", "height", "time", "gamestage", "and", "or"
+
+
 Possible restricted objects: "mod", "tag", "item/block"
+
+
 Each restriction can only use one of these. 
+
+
 Usage: 
+
+
 "mod": "minecraft",
 "tag": "minecraft:beds",
 "name": "minecraft:stone",
 
 
 Each restriction may apply to block placement or item usage. Depending on the item you may need to activate both.
+
+
 Usage: 
+
+
 "item": true,
 "block": true,
 
 
 The dimension and gamestage restriction type have their own specifier:
+
+
 "dimension": "minecraft:overworld",
 "stage": "example_stage",
 
