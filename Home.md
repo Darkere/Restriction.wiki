@@ -13,6 +13,7 @@ Usage:
 "tag": "minecraft:beds",
 "name": "minecraft:stone",
 
+
 Each restriction may apply to block placement or item usage. Depending on the item you may need to activate both.
 Usage: 
 "item": true,
@@ -22,6 +23,7 @@ Usage:
 The dimension and gamestage restriction type have their own specifier:
 "dimension": "minecraft:overworld",
 "stage": "example_stage",
+
 
 The "and" and "or" restriction types can be used to combine multiple restrictions. In that case the restricted object comes from the top level restriction. The sub restriction types may be defined in the "first" and "second" block (see example datapack). 
  
