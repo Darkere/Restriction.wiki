@@ -1,6 +1,6 @@
 Welcome to the Restriction wiki!
 
-Restriction allows you to restrict certain rightclick actions until certain conditions are met. Restrictions are defined in datapacks. 
+Restriction allows you to restrict rightclick actions until certain conditions are met. Restrictions are defined in datapacks. 
 
 Example datapack here: https://github.com/Darkere/Restriction/raw/1.16/testdatapack.zip
 
