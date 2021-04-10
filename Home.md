@@ -41,3 +41,5 @@ The dimension and gamestage restriction type have their own specifier:
 
 The "and" and "or" restriction types can be used to combine multiple restrictions. In that case the restricted object comes from the top level restriction. The sub restriction types may be defined in the "first" and "second" block (see example datapack). 
  
+
+"amount" is hopefully self explanatory
