@@ -2,7 +2,7 @@ Welcome to the Restriction wiki!
 
 Restriction allows you to restrict certain rightclick actions until certain conditions are met. Restrictions are defined in datapacks. 
 
-Example datapack here: 
+Example datapack here: https://github.com/Darkere/Restriction/raw/1.16/testdatapack.zip
 
 
 Possible types: "seesky", "level", "dimension", "height", "time", "gamestage", "and", "or"
