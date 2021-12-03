@@ -43,3 +43,5 @@ The "and" and "or" restriction types can be used to combine multiple restriction
  
 
 "amount" is hopefully self explanatory
+
+"errorKey":"your.custom.lang.key" can be used to Output custom Error Messages.
